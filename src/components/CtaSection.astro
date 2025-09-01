@@ -1,0 +1,162 @@
+---
+// src/components/CtaSection.astro
+---
+
+<section id="cta" class="relative py-24 overflow-hidden">
+    <!-- Background elements -->
+    <div class="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 z-0"></div>
+    
+    <!-- Animated background elements -->
+    <div class="absolute top-1/4 left-1/4 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl animate-pulse-slow"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl animate-pulse-slower"></div>
+    
+    <!-- Grid pattern -->
+    <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+
+    <div class="container relative z-10 mx-auto px-4 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+            <!-- Badge -->
+            <div class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-blue-500/10 to-cyan-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium mb-8">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+                PENAWARAN TERBATAS
+            </div>
+            
+            <!-- Heading -->
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+                Siap Mengubah <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Masa Depan Finansial</span> Anda?
+            </h2>
+            
+            <!-- Description -->
+            <p class="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed max-w-3xl mx-auto">
+                Jangan tunda kesuksesan trading Anda. Bergabunglah dengan <span class="text-blue-400 font-semibold">500+ trader</span> 
+                yang telah menemukan jalan menuju financial freedom melalui program komprehensif kami.
+            </p>
+
+            <!-- Benefits Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10" data-aos="fade-up" data-aos-delay="200">
+                <div class="flex flex-col items-center p-4">
+                    <div class="w-12 h-12 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <span class="text-white font-medium text-sm">Akses Seumur Hidup</span>
+                </div>
+                
+                <div class="flex flex-col items-center p-4">
+                    <div class="w-12 h-12 bg-cyan-500/10 rounded-2xl flex items-center justify-center mb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <span class="text-white font-medium text-sm">Dukungan Mentor 24/7</span>
+                </div>
+                
+                <div class="flex flex-col items-center p-4">
+                    <div class="w-12 h-12 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+                        </svg>
+                    </div>
+                    <span class="text-white font-medium text-sm">Komunitas Eksklusif</span>
+                </div>
+            </div>
+
+            <!-- Main CTA Button -->
+            <div class="mb-8" data-aos="fade-up" data-aos-delay="300">
+                <a 
+                    href="/register" 
+                    class="group relative bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-bold text-lg md:text-xl px-12 py-5 rounded-2xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl hover:shadow-blue-500/30 inline-flex items-center justify-center"
+                >
+                    <span class="mr-3">Daftar Sekarang Juga</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                    </svg>
+                    
+                    <!-- Button shine effect -->
+                    <span class="absolute inset-0 flex items-center justify-center w-full h-full transition-opacity duration-700 opacity-0 group-hover:opacity-100">
+                        <span class="absolute top-0 w-20 h-full -skew-x-12 bg-white/20 group-hover:animate-shine"></span>
+                    </span>
+                </a>
+            </div>
+
+            <!-- Secondary CTA -->
+            <div data-aos="fade-up" data-aos-delay="400">
+                <a 
+                    href="#harga" 
+                    class="inline-flex items-center text-cyan-400 hover:text-cyan-300 transition-colors duration-300 group"
+                >
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2 group-hover:animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13l-3 3m0 0l-3-3m3 3V8m0 13a9 9 0 110-18 9 9 0 010 18z" />
+                    </svg>
+                    <span class="text-sm font-medium">Lihat Paket Harga dan Benefit Lengkap</span>
+                </a>
+            </div>
+
+            <!-- Trust indicators -->
+            <div class="mt-12 pt-8 border-t border-gray-700/50" data-aos="fade-up" data-aos-delay="500">
+                <p class="text-gray-400 text-sm mb-6">Dipercaya oleh 500+ trader dari berbagai latar belakang</p>
+                <div class="flex flex-wrap justify-center items-center gap-8 opacity-80">
+                    <!-- Trust badge 1 -->
+                    <div class="flex items-center text-gray-300">
+                        <svg class="w-5 h-5 text-green-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                        <span class="text-sm">Garansi 30 Hari</span>
+                    </div>
+                    
+                    <!-- Trust badge 2 -->
+                    <div class="flex items-center text-gray-300">
+                        <svg class="w-5 h-5 text-blue-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                        </svg>
+                        <span class="text-sm">Pembayaran Aman</span>
+                    </div>
+                    
+                    <!-- Trust badge 3 -->
+                    <div class="flex items-center text-gray-300">
+                        <svg class="w-5 h-5 text-yellow-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                        <span class="text-sm">Sertifikat Penyelesaian</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .bg-grid-pattern {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(255 255 255 / 0.05)'%3e%3cpath d='M0 .5H31.5V32'/%3e%3c/svg%3e");
+    }
+    
+    @keyframes pulse-slow {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.4; }
+    }
+    
+    @keyframes pulse-slower {
+        0%, 100% { opacity: 0.1; }
+        50% { opacity: 0.3; }
+    }
+    
+    .animate-pulse-slow {
+        animation: pulse-slow 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    
+    .animate-pulse-slower {
+        animation: pulse-slower 8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    
+    @keyframes shine {
+        0% { left: -100%; }
+        100% { left: 100%; }
+    }
+    
+    .animate-shine {
+        animation: shine 1.5s ease-in-out;
+    }
+</style>

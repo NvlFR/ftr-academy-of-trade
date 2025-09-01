@@ -1,0 +1,167 @@
+---
+// src/components/FeaturesSection.astro
+---
+
+<section id="fitur" class="relative py-24 overflow-hidden">
+    <!-- Background elements -->
+    <div class="absolute inset-0 bg-gradient-to-b from-gray-900 to-gray-800 z-0"></div>
+    <div class="absolute top-0 left-0 w-full h-1/2 bg-gradient-to-b from-blue-500/5 to-transparent z-0"></div>
+    
+    <!-- Decorative elements -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+
+    <div class="container relative z-10 mx-auto px-4 lg:px-8">
+        <!-- Section Header -->
+        <div class="text-center mb-16" data-aos="fade-up">
+            <div class="inline-flex items-center px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+                KEUNGGULAN PLATFORM
+            </div>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+                Mengapa Memilih <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Academy Of Trade?</span>
+            </h2>
+            <p class="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                Kami tidak hanya memberikan teori, tetapi membekali Anda dengan strategi trading yang teruji, 
+                dukungan mentor profesional, dan komunitas yang akan membantu Anda meraih kesuksesan di pasar forex.
+            </p>
+        </div>
+        
+        <!-- Features Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="group relative bg-gradient-to-b from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-cyan-400/30 transition-all duration-500 hover:-translate-y-2" 
+                 data-aos="fade-up" data-aos-delay="100">
+                <div class="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-cyan-500/5 opacity-0 group-hover:opacity-100 rounded-2xl transition-opacity duration-500"></div>
+                <div class="relative z-10">
+                    <div class="flex items-center justify-center h-16 w-16 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v11.494m-9-5.747h18M12 18.747l-4.243-4.243m8.486 0L12 18.747"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Kurikulum Terstruktur</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Materi lengkap dari dasar hingga advanced, dirancang secara sistematis untuk memudahkan pemahaman 
+                        dan langsung dapat diaplikasikan dalam trading Anda.
+                    </p>
+                    <ul class="mt-4 space-y-2">
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Level Pemula hingga Mahir
+                        </li>
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Studi Kasus Real Market
+                        </li>
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Update Materi Berkala
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Feature 2 -->
+            <div class="group relative bg-gradient-to-b from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-cyan-400/30 transition-all duration-500 hover:-translate-y-2" 
+                 data-aos="fade-up" data-aos-delay="200">
+                <div class="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-cyan-500/5 opacity-0 group-hover:opacity-100 rounded-2xl transition-opacity duration-500"></div>
+                <div class="relative z-10">
+                    <div class="flex items-center justify-center h-16 w-16 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Mentor Profesional</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Belajar langsung dari trader profesional dengan pengalaman tahunan di pasar forex, 
+                        siap membimbing Anda hingga mampu menganalisis market secara mandiri.
+                    </p>
+                    <ul class="mt-4 space-y-2">
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Pengalaman 5+ Tahun Trading
+                        </li>
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Sesi Live Coaching Mingguan
+                        </li>
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Personal Feedback Trading
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Feature 3 -->
+            <div class="group relative bg-gradient-to-b from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-cyan-400/30 transition-all duration-500 hover:-translate-y-2" 
+                 data-aos="fade-up" data-aos-delay="300">
+                <div class="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-cyan-500/5 opacity-0 group-hover:opacity-100 rounded-2xl transition-opacity duration-500"></div>
+                <div class="relative z-10">
+                    <div class="flex items-center justify-center h-16 w-16 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Komunitas Eksklusif</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Bergabung dengan komunitas trader aktif yang saling mendukung, berbagi insight, 
+                        dan bersama-sama menganalisis peluang trading di berbagai kondisi market.
+                    </p>
+                    <ul class="mt-4 space-y-2">
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Private Discord Group
+                        </li>
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Daily Market Analysis
+                        </li>
+                        <li class="flex items-center text-sm text-cyan-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            Networking Session
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional CTA -->
+        <div class="text-center mt-16" data-aos="fade-up" data-aos-delay="400">
+            <a href="/register" class="inline-flex items-center bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-cyan-500/20">
+                <span>Gabung Sekarang</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+            </a>
+            <p class="text-gray-400 text-sm mt-4">Dapatkan akses penuh ke semua fitur dan mulai perjalanan trading Anda hari ini</p>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Custom animation for feature cards */
+    .group:hover .group-hover\:scale-110 {
+        transform: scale(1.1);
+    }
+</style>

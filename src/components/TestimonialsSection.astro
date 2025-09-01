@@ -1,0 +1,170 @@
+---
+// src/components/TestimonialsSection.astro
+---
+
+<section id="testimoni" class="relative py-24 overflow-hidden">
+    <!-- Background elements -->
+    <div class="absolute inset-0 bg-gradient-to-b from-gray-900 to-gray-800 z-0"></div>
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-500/5 to-transparent z-0"></div>
+    
+    <!-- Decorative elements -->
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+
+    <div class="container relative z-10 mx-auto px-4 lg:px-8">
+        <!-- Section Header -->
+        <div class="text-center mb-16" data-aos="fade-up">
+            <div class="inline-flex items-center px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-sm font-medium mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" />
+                </svg>
+                TESTIMONI SISWA
+            </div>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+                Apa Kata <span class="bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">Mereka</span> yang Telah Bergabung?
+            </h2>
+            <p class="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                Kisah sukses dan transformasi mereka adalah bukti nyata dari kualitas materi, 
+                bimbingan mentor, dan komunitas yang kami bangun di Academy Of Trade.
+            </p>
+        </div>
+
+        <!-- Testimonials Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+            <!-- Testimonial 1 -->
+            <div class="group relative bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-cyan-400/30 transition-all duration-500 hover:-translate-y-1" 
+                 data-aos="fade-up" data-aos-delay="100">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-cyan-500/5 rounded-bl-full"></div>
+                <div class="relative z-10">
+                    <!-- Rating -->
+                    <div class="flex items-center mb-6">
+                        <div class="flex mr-3">
+                            {[1, 2, 3, 4, 5].map((star) => (
+                                <svg key={star} class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                            ))}
+                        </div>
+                        <span class="text-sm text-cyan-400 font-medium">5.0</span>
+                    </div>
+                    
+                    <!-- Quote -->
+                    <blockquote class="text-gray-300 text-lg leading-relaxed mb-6 relative">
+                        <svg class="absolute -left-2 -top-2 w-8 h-8 text-cyan-400/20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                        </svg>
+                        "Materi yang diajarkan sangat to the point dan mudah diaplikasikan. Dalam sebulan, saya sudah bisa profit konsisten. Mentornya juga sangat responsif. Sangat direkomendasikan!"
+                    </blockquote>
+                    
+                    <!-- Author -->
+                    <footer class="flex items-center">
+                        <div class="flex-shrink-0 mr-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-full flex items-center justify-center text-white font-bold text-lg">
+                                BS
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-white font-semibold">Budi Santoso</div>
+                            <div class="text-cyan-400 text-sm">Trader Penuh Waktu</div>
+                            <div class="flex items-center text-gray-500 text-sm mt-1">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                </svg>
+                                Bergabung April 2023
+                            </div>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="group relative bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700/50 hover:border-cyan-400/30 transition-all duration-500 hover:-translate-y-1" 
+                 data-aos="fade-up" data-aos-delay="200">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-blue-500/5 rounded-bl-full"></div>
+                <div class="relative z-10">
+                    <!-- Rating -->
+                    <div class="flex items-center mb-6">
+                        <div class="flex mr-3">
+                            {[1, 2, 3, 4, 5].map((star) => (
+                                <svg key={star} class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                            ))}
+                        </div>
+                        <span class="text-sm text-cyan-400 font-medium">5.0</span>
+                    </div>
+                    
+                    <!-- Quote -->
+                    <blockquote class="text-gray-300 text-lg leading-relaxed mb-6 relative">
+                        <svg class="absolute -left-2 -top-2 w-8 h-8 text-cyan-400/20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                        </svg>
+                        "Saya seorang pemula total dan sempat ragu. Tapi komunitas di Academy Of Trade sangat membantu. Setiap ada pertanyaan, pasti ada yang menjawab. Sekarang saya sudah paham dasar-dasar trading."
+                    </blockquote>
+                    
+                    <!-- Author -->
+                    <footer class="flex items-center">
+                        <div class="flex-shrink-0 mr-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-lg">
+                                SA
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-white font-semibold">Siti Aisyah</div>
+                            <div class="text-cyan-400 text-sm">Karyawan Swasta</div>
+                            <div class="flex items-center text-gray-500 text-sm mt-1">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                </svg>
+                                Bergabung Juni 2023
+                            </div>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center" data-aos="fade-up" data-aos-delay="300">
+            <div class="bg-gray-800/50 backdrop-blur-sm p-6 rounded-2xl border border-gray-700/50">
+                <div class="text-3xl md:text-4xl font-bold text-cyan-400 mb-2">500+</div>
+                <div class="text-gray-300 text-sm">Siswa Aktif</div>
+            </div>
+            <div class="bg-gray-800/50 backdrop-blur-sm p-6 rounded-2xl border border-gray-700/50">
+                <div class="text-3xl md:text-4xl font-bold text-cyan-400 mb-2">98%</div>
+                <div class="text-gray-300 text-sm">Kepuasan Siswa</div>
+            </div>
+            <div class="bg-gray-800/50 backdrop-blur-sm p-6 rounded-2xl border border-gray-700/50">
+                <div class="text-3xl md:text-4xl font-bold text-cyan-400 mb-2">4.9/5</div>
+                <div class="text-gray-300 text-sm">Rating Average</div>
+            </div>
+            <div class="bg-gray-800/50 backdrop-blur-sm p-6 rounded-2xl border border-gray-700/50">
+                <div class="text-3xl md:text-4xl font-bold text-cyan-400 mb-2">24/7</div>
+                <div class="text-gray-300 text-sm">Dukungan Mentor</div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center mt-16" data-aos="fade-up" data-aos-delay="400">
+            <div class="bg-gradient-to-r from-gray-800 to-gray-900 border border-gray-700/50 rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Siap Mengubah Perjalanan Trading Anda?</h3>
+                <p class="text-gray-300 mb-6 max-w-2xl mx-auto">
+                    Bergabunglah dengan ratusan trader lainnya yang telah menemukan kesuksesan melalui program kami.
+                </p>
+                <a href="/register" class="inline-flex items-center bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-cyan-500/20">
+                    <span>Daftar Sekarang</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Custom styling for the testimonial cards */
+    .group:hover .group-hover\:-translate-y-1 {
+        transform: translateY(-0.25rem);
+    }
+</style>

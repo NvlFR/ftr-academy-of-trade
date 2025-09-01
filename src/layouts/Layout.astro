@@ -1,22 +1,52 @@
+---
+// src/layouts/Layout.astro
+import '../styles/global.css'; 
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import 'aos/dist/aos.css';
+interface Props {
+	title: string;
+	description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
 <!doctype html>
-<html lang="en">
+<html lang="id" class="scroll-smooth">
 	<head>
 		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>{title}</title>
+		 <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alamatsitusanda.com/">
+    <meta property="og:title" content="Academy Of Trade - Belajar Trading Forex dari Nol">
+    <meta property="og:description" content="Kursus trading forex online terlengkap...">
+    <meta property="og:image" content="https://alamatsitusanda.com/gambar-preview.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://alamatsitusanda.com/">
+    <meta property="twitter:title" content="Academy Of Trade - Belajar Trading Forex dari Nol">
+    <meta property="twitter:description" content="Kursus trading forex online terlengkap...">
+    <meta property="twitter:image" content="https://alamatsitusanda.com/gambar-preview.jpg">
 	</head>
-	<body>
+	<body class="bg-gray-900 text-white antialiased">
+		
+		<Header />
+
 		<slot />
+		
+		<Footer />
+		<script>
+			import AOS from 'aos';
+			AOS.init({
+				once: true, // Animasi hanya berjalan sekali
+				duration: 700, // Durasi animasi dalam milidetik
+			});
+		</script>
+
 	</body>
 </html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>

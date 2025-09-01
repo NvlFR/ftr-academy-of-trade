@@ -1,0 +1,281 @@
+---
+// src/components/FaqSection.astro
+---
+
+<section id="faq" class="relative py-24 overflow-hidden">
+    <!-- Background elements -->
+    <div class="absolute inset-0 bg-gradient-to-b from-gray-900 to-gray-800 z-0"></div>
+    <div class="absolute top-0 left-0 w-full h-1/2 bg-gradient-to-b from-blue-500/5 to-transparent z-0"></div>
+    
+    <!-- Decorative elements -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+
+    <div class="container relative z-10 mx-auto px-4 lg:px-8">
+        <!-- Section Header -->
+        <div class="text-center mb-16" data-aos="fade-up">
+            <div class="inline-flex items-center px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                PERTANYAAN UMUM
+            </div>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+                Pertanyaan <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">yang Sering Diajukan</span>
+            </h2>
+            <p class="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                Temukan jawaban atas pertanyaan paling umum tentang program kami. 
+                Masih ada yang ingin ditanyakan? Tim support kami siap membantu Anda.
+            </p>
+        </div>
+
+        <!-- FAQ Grid -->
+        <div class="max-w-4xl mx-auto">
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="group bg-gradient-to-b from-gray-800 to-gray-900 rounded-2xl border border-gray-700/50 hover:border-blue-400/30 transition-all duration-300 overflow-hidden" 
+                     data-aos="fade-up" data-aos-delay="100">
+                    <details class="p-0">
+                        <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mr-4 mt-1">
+                                    <div class="w-6 h-6 rounded-full bg-blue-500/10 flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <span class="text-lg font-semibold text-white pr-4">
+                                    Apakah kursus ini cocok untuk pemula total?
+                                </span>
+                            </div>
+                            <svg class="w-5 h-5 text-blue-400 flex-shrink-0 transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </summary>
+                        <div class="px-6 pb-6 ml-10">
+                            <div class="bg-blue-500/10 rounded-lg p-4 border border-blue-500/20">
+                                <p class="text-gray-300 leading-relaxed">
+                                    Tentu saja! Kurikulum kami dirancang khusus mulai dari dasar, seperti pengenalan forex, terminologi trading, 
+                                    hingga strategi trading yang kompleks. Anda tidak memerlukan pengalaman sama sekali untuk memulai. 
+                                    Kami akan memandu Anda langkah demi langkah melalui modul pembelajaran yang terstruktur.
+                                </p>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="group bg-gradient-to-b from-gray-800 to-gray-900 rounded-2xl border border-gray-700/50 hover:border-blue-400/30 transition-all duration-300 overflow-hidden" 
+                     data-aos="fade-up" data-aos-delay="150">
+                    <details class="p-0">
+                        <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mr-4 mt-1">
+                                    <div class="w-6 h-6 rounded-full bg-blue-500/10 flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <span class="text-lg font-semibold text-white pr-4">
+                                    Berapa lama saya bisa mengakses materi kursus?
+                                </span>
+                            </div>
+                            <svg class="w-5 h-5 text-blue-400 flex-shrink-0 transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </summary>
+                        <div class="px-6 pb-6 ml-10">
+                            <div class="bg-blue-500/10 rounded-lg p-4 border border-blue-500/20">
+                                <p class="text-gray-300 leading-relaxed">
+                                    Setelah Anda mendaftar, Anda akan mendapatkan <span class="text-blue-400 font-medium">akses seumur hidup</span> 
+                                    ke semua materi kursus, termasuk semua pembaruan dan tambahan konten di masa depan tanpa biaya tambahan. 
+                                    Anda bisa belajar sesuai kecepatan Anda sendiri dan kembali mengulang materi kapan saja.
+                                </p>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="group bg-gradient-to-b from-gray-800 to-gray-900 rounded-2xl border border-gray-700/50 hover:border-blue-400/30 transition-all duration-300 overflow-hidden" 
+                     data-aos="fade-up" data-aos-delay="200">
+                    <details class="p-0">
+                        <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mr-4 mt-1">
+                                    <div class="w-6 h-6 rounded-full bg-blue-500/10 flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <span class="text-lg font-semibold text-white pr-4">
+                                    Apakah ada jaminan saya akan profit?
+                                </span>
+                            </div>
+                            <svg class="w-5 h-5 text-blue-400 flex-shrink-0 transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </summary>
+                        <div class="px-6 pb-6 ml-10">
+                            <div class="bg-blue-500/10 rounded-lg p-4 border border-blue-500/20">
+                                <p class="text-gray-300 leading-relaxed">
+                                    Sebagai platform edukasi yang bertanggung jawab, kami <span class="text-blue-400 font-medium">tidak dapat memberikan jaminan profit</span> 
+                                    karena trading forex melibatkan risiko kerugian. Namun, kami menjamin akan memberikan Anda:
+                                </p>
+                                <ul class="mt-3 space-y-2">
+                                    <li class="flex items-start">
+                                        <svg class="w-5 h-5 text-green-400 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                        <span>Pengetahuan dan strategi trading yang teruji</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="w-5 h-5 text-green-400 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                        <span>Manajemen risiko yang komprehensif</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="w-5 h-5 text-green-400 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                        <span>Dukungan mentor untuk memaksimalkan peluang keberhasilan Anda</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="group bg-gradient-to-b from-gray-800 to-gray-900 rounded-2xl border border-gray-700/50 hover:border-blue-400/30 transition-all duration-300 overflow-hidden" 
+                     data-aos="fade-up" data-aos-delay="250">
+                    <details class="p-0">
+                        <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 mr-4 mt-1">
+                                    <div class="w-6 h-6 rounded-full bg-blue-500/10 flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <span class="text-lg font-semibold text-white pr-4">
+                                    Bagaimana cara mendapatkan dukungan dari mentor?
+                                </span>
+                            </div>
+                            <svg class="w-5 h-5 text-blue-400 flex-shrink-0 transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </summary>
+                        <div class="px-6 pb-6 ml-10">
+                            <div class="bg-blue-500/10 rounded-lg p-4 border border-blue-500/20">
+                                <p class="text-gray-300 leading-relaxed">
+                                    Anda akan mendapatkan akses ke berbagai channel dukungan:
+                                </p>
+                                <ul class="mt-3 space-y-2">
+                                    <li class="flex items-start">
+                                        <svg class="w-5 h-5 text-cyan-400 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                        <span><span class="text-cyan-400 font-medium">Group Discord Eksklusif</span> untuk diskusi harian</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="w-5 h-5 text-cyan-400 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                        <span><span class="text-cyan-400 font-medium">Sesi Q&A Mingguan</span> dengan mentor profesional</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="w-5 h-5 text-cyan-400 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                        <span><span class="text-cyan-400 font-medium">Dukungan Personal</span> melalui ticket system</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Support CTA -->
+        <div class="text-center mt-16" data-aos="fade-up" data-aos-delay="300">
+            <div class="bg-gradient-to-r from-gray-800 to-gray-900 border border-gray-700/50 rounded-2xl p-8 md:p-12 max-w-2xl mx-auto">
+                <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Masih ada pertanyaan?</h3>
+                <p class="text-gray-300 mb-6">
+                    Tim support kami siap membantu menjawab semua pertanyaan Anda tentang program Academy Of Trade.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="mailto:support@academyoftrade.com" class="bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-300">
+                        Hubungi Support
+                    </a>
+                    <a href="https://wa.me/628123456789" class="border border-gray-600 hover:border-cyan-400 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-300 flex items-center justify-center">
+                        <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.864 3.488"/>
+                        </svg>
+                        Chat WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Enhanced FAQ interaction
+    document.addEventListener('DOMContentLoaded', () => {
+        const faqItems = document.querySelectorAll('#faq details');
+        
+        faqItems.forEach(item => {
+            item.addEventListener('toggle', () => {
+                const icon = item.querySelector('svg:last-child');
+                if (item.open) {
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    icon.style.transform = 'rotate(0deg)';
+                }
+            });
+        });
+    });
+</script>
+
+<style>
+    /* Custom styling for FAQ items */
+    details summary::-webkit-details-marker {
+        display: none;
+    }
+    
+    details[open] summary {
+        margin-bottom: 0.5rem;
+    }
+    
+    details summary {
+        transition: all 0.3s ease;
+    }
+    
+    /* Smooth animation for details content */
+    details > div {
+        animation: fadeIn 0.3s ease forwards;
+    }
+    
+    @keyframes fadeIn {
+        0% {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
